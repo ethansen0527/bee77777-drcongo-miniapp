@@ -1,5 +1,4 @@
 <!doctype html>
-<!-- STATIC DRAFT — NOT DEPLOYED. Repo pending creation by Ethan; set menu button and play address only after GitHub Pages deployment. Bot not created yet; no Bot links on this page. -->
 <html lang="fr">
 <head>
 <meta charset="utf-8" />
@@ -193,22 +192,6 @@
   }
   .toast.show{transform:translate(-50%,0);opacity:1}
 
-    /* --- New-user journey (static view; live progress lives in the bot) --- */
-    .journey{margin-top:18px;background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
-    .journey h2{margin:0 0 4px;font-size:19px}
-    .journey .j-sub{color:var(--hint);font-size:13px;line-height:1.5;margin:0 0 12px}
-    .journey h3{margin:16px 0 6px;font-size:16px}
-    .journey ul{margin:6px 0;padding:0;list-style:none}
-    .journey li{padding:7px 0;border-bottom:1px dashed var(--line);font-size:14px;line-height:1.5}
-    .journey li:last-child{border-bottom:0}
-    .journey .pts{font-weight:800;color:var(--accent);white-space:nowrap}
-    .journey .j-note{font-size:12px;color:var(--hint);line-height:1.55;margin:10px 0 0}
-    .journey .j-foot{font-size:12px;color:var(--hint);line-height:1.55;margin:14px 0 0;padding-top:10px;border-top:1px solid var(--line)}
-    .journey .j-cta{margin:12px 0 4px}
-    .journey a{color:var(--accent)}
-    .game-try{margin-top:12px}
-    .game-try .btn{padding:11px 14px;font-size:14px}
-
 </style>
 </head>
 <body>
@@ -217,26 +200,26 @@
   <!-- HERO -->
   <header class="hero">
     <div class="hero-top">
-      <span class="flag" style="background:#007fff">🇨🇩 RD CONGO</span>
-      <span class="hero-live"><span class="dot"></span> Official MiniApp (draft — not deployed) · Bot [待建]</span>
+      <span class="flag" style="background:#0057b8">🇨🇩 RD CONGO</span>
+      <span class="hero-live"><span class="dot"></span> Official MiniApp &middot; @Bee77777DRCongoBot</span>
     </div>
-    <h1>Bee77777 <span>RD Congo</span></h1>
-    <p class="lead" id="greeting">Suivez le Bot pour recevoir les activités du jour et jouer en un tap.</p>
+    <h1>Bee77777 <span>DR Congo</span></h1>
+    <p class="lead" id="greeting">Suivez le Bot pour recevoir les activités quotidiennes et entrer dans le jeu en un tap.</p>
     <div class="hero-meta">
-      <span class="chip">⚡ Parties de moins d’une minute</span>
-      <span class="chip">🕗 Activités quotidiennes · 20:00 (Kinshasa, proposé)</span>
+      <span class="chip">⚡ Des jeux de moins d'une minute</span>
+      <span class="chip">🕘 Activités quotidiennes · 19:30 (Kinshasa)</span>
       <span class="chip">💱 Devise : CDF</span>
     </div>
-    <div class="hero-note">Brouillon statique — non déployé. Valeurs <b>proposées, en attente de confirmation</b> : le Bot <b>@Bee77777DRCongoBot</b> n’est pas encore créé, le code d’attribution <b>drcongo_ads</b> est [拟定，待核实], et l’envoi quotidien à <b>20:00 (Kinshasa)</b> est proposé. Le canal RD Congo est en ligne : https://t.me/Bee77777DRCongo. Aucun jeu, montant, jackpot, code, multiplicateur de mise ou palier de dépôt n’est indiqué sur cette page — tout est <b>[待确认]</b>.</div>
+    <div class="hero-note">Le Bot <b>@Bee77777DRCongoBot</b> et la chaîne officielle <b>@Bee77777DRCongo</b> sont en ligne. Les activités quotidiennes sont envoyées à <b>19:30 (heure de Kinshasa)</b>.</div>
   </header>
 
   <!-- ATTRIBUTION -->
   <div class="attr" id="attrPanel">
     <div class="attr-head">
-      <h2>Your source · Attribution</h2>
-      <span class="attr-status none" id="attrStatus">Checking…</span>
+      <h2>Your source &middot; Attribution</h2>
+      <span class="attr-status none" id="attrStatus">Checking&hellip;</span>
     </div>
-    <div class="code-big" id="sourceCode">—</div>
+    <div class="code-big" id="sourceCode">&mdash;</div>
     <div class="attr-grid">
       <div class="attr-item">
         <label>Visitor</label>
@@ -244,101 +227,148 @@
       </div>
       <div class="attr-item">
         <label>First visit</label>
-        <strong class="mono" id="visitTime">—</strong>
+        <strong class="mono" id="visitTime">&mdash;</strong>
       </div>
     </div>
-    <p class="attr-note">Ce code est venu avec votre lien (<b>startapp</b>) et c’est celui qui doit accompagner votre inscription et votre premier dépôt. Si vous êtes venu sans lien de campagne, il s’affiche comme <b>aucun code</b>. Suivez le Bot avec le même code pour que votre inscription reste liée à cette campagne.</p>
+    <p class="attr-note">This code came with your link (<b>startapp</b>) and is the one that should accompany your registration and your first deposit. If you came without a campaign link, it shows as <b>no code</b>. Follow the Bot with the same code so your registration stays linked to this campaign.</p>
   </div>
 
   <!-- CTAs -->
   <div class="cta-stack">
-    <button class="btn btn-primary" id="playBtn" type="button">🎮 Jouer</button>
+    <button class="btn btn-primary" id="playBtn" type="button">&#127918; Play now</button>
     <div class="btn-row">
-      <button class="btn btn-secondary" id="followBotBtn" type="button">📢 Suivre le Bot</button>
-      <button class="btn btn-ghost" id="channelBtn" type="button">📣 Rejoindre le canal</button>
+      <button class="btn btn-secondary" id="followBotBtn" type="button">&#128227; Follow the Bot</button>
+      <button class="btn btn-ghost" id="channelBtn" type="button">&#128226; Join the channel</button>
     </div>
-    <p class="cta-hint">Le bouton Jouer ouvre bee77777.com directement — <b>[归因未接，裸站链]</b>. Le Bot n’est pas encore créé : « Suivre le Bot » affiche seulement un avis pour l’instant [待确认]. Rejoignez le canal pour recevoir les activités du jour.</p>
+    <p class="cta-hint">Suivre le Bot vous inscrit sur sa liste : c'est ainsi que vous recevez les activités du jour à 19:30 (heure de Kinshasa), même si vous ne jouez pas aujourd'hui. La chaîne officielle @Bee77777DRCongo publie aussi les activités du jour.</p>
   </div>
+
+  <!-- WELCOME & POINTS -->
+  <section aria-labelledby="welcomeTitle">
+    <div class="sec-head">
+      <h2 id="welcomeTitle">Bonus de bienvenue et points</h2>
+      <span>Nouveau ici ? Commencez ici.</span>
+    </div>
+    <div class="panel">
+      <h3>Bonus de bienvenue &mdash; 2,000 CDF</h3>
+      <p>Pour le retirer, passez par le message privé du Bot — touchez « Suivre le Bot », appuyez sur Start, et le Bot vous enverra votre code de bienvenue en message privé. Le code lui-même n'est jamais affiché ici.</p>
+    </div>
+    <div class="panel">
+      <h3>Points</h3>
+      <p><b>+20 points</b> par ami invité — crédités après que votre ami est resté 24 heures dans la chaîne.</p>
+      <p>Échangez vos points contre un bonus :</p>
+      <table>
+        <tr><th>Points</th><th>Bonus</th></tr>
+        <tr><td>100</td><td><b>600 CDF</b></td></tr>
+        <tr><td>200</td><td><b>1,200 CDF</b></td></tr>
+        <tr><td>300</td><td><b>1,800 CDF</b></td></tr>
+      </table>
+      <p>L'échange minimum est de <b>100 points</b>. Le bonus échangé est soumis à un <b>wagering de 20x</b>. Vous pouvez aussi augmenter votre solde avec les missions Earn Cash sur le site.</p>
+    </div>
+  </section>
+
+  <!-- FIRST DEPOSIT -->
+  <section aria-labelledby="depositTitle">
+    <div class="sec-head">
+      <h2 id="depositTitle">Premier dépôt</h2>
+      <span>8 paliers · wagering 6x</span>
+    </div>
+    <div class="panel">
+      <table>
+        <tr><th>Dépôt</th><th>Bonus</th></tr>
+        <tr><td>FC 2,000</td><td><b>+377</b></td></tr>
+        <tr><td>FC 5,000</td><td><b>+1,277</b></td></tr>
+        <tr><td>FC 10,000</td><td><b>+1,777</b></td></tr>
+        <tr><td>FC 20,000</td><td><b>+3,377</b></td></tr>
+        <tr><td>FC 50,000</td><td><b>+7,777</b></td></tr>
+        <tr><td>FC 100,000</td><td><b>+14,777</b></td></tr>
+        <tr><td>FC 200,000</td><td><b>+19,777</b></td></tr>
+        <tr><td>FC 500,000</td><td><b>+43,777</b></td></tr>
+      </table>
+      <p>Moyens de paiement : Vodacom, Orange Money, Airtel. Choisissez votre moyen de paiement, saisissez votre numéro de téléphone, sélectionnez le montant, puis appuyez sur Deposit.</p>
+    </div>
+  </section>
 
   <!-- GAMES -->
   <section aria-labelledby="gamesTitle">
     <div class="sec-head">
-      <h2 id="gamesTitle">Top jeux en RD Congo</h2>
-      <span>À confirmer</span>
+      <h2 id="gamesTitle">Jeux les plus joués en RDC</h2>
+      <span>Confirmé par KOKO</span>
     </div>
-
     <article class="game">
       <div class="game-placeholder">
         <div class="big">🎰</div>
-        <strong>Jeu vedette 1 — [待确认]</strong>
-        <small>À confirmer — KOKO confirmera les 3 meilleurs jeux de RD Congo.</small>
+        <strong>Fortune Garuda 1000</strong>
+        <small>Confirmed top game in DR Congo &mdash; in-game screenshot pending.</small>
       </div>
       <div class="game-body">
-        <h3>Jeu vedette 1</h3>
-        <p>Aucun nom de jeu, fournisseur ou détail pour l’instant — rien n’est inventé ici.</p>
-        <div class="pending-note">ℹ️ Les meilleurs jeux de RD Congo sont toujours <b>en attente de confirmation</b> par le responsable des opérations (KOKO). Aucun nom de jeu, fournisseur, table de gains ou capture d’écran n’est publié avant confirmation et capture dans Bee77777.</div>
+        <h3>Fortune Garuda 1000</h3>
+        <p>L'un des jeux les plus joués en RDC, confirmé par KOKO. Capture d'écran réelle du jeu en attente dans Bee77777.</p>
       </div>
     </article>
+
     <article class="game">
       <div class="game-placeholder">
         <div class="big">🎲</div>
-        <strong>Jeu vedette 2 — [待确认]</strong>
-        <small>À confirmer — KOKO confirmera les 3 meilleurs jeux de RD Congo.</small>
+        <strong>Lucky Jaguar 500</strong>
+        <small>Confirmed top game in DR Congo &mdash; in-game screenshot pending.</small>
       </div>
       <div class="game-body">
-        <h3>Jeu vedette 2</h3>
-        <p>Aucun nom de jeu, fournisseur ou détail pour l’instant — rien n’est inventé ici.</p>
-        <div class="pending-note">ℹ️ Les meilleurs jeux de RD Congo sont toujours <b>en attente de confirmation</b> par le responsable des opérations (KOKO). Aucun nom de jeu, fournisseur, table de gains ou capture d’écran n’est publié avant confirmation et capture dans Bee77777.</div>
+        <h3>Lucky Jaguar 500</h3>
+        <p>L'un des jeux les plus joués en RDC, confirmé par KOKO. Capture d'écran réelle du jeu en attente dans Bee77777.</p>
       </div>
     </article>
+
     <article class="game">
       <div class="game-placeholder">
         <div class="big">🃏</div>
-        <strong>Jeu vedette 3 — [待确认]</strong>
-        <small>À confirmer — KOKO confirmera les 3 meilleurs jeux de RD Congo.</small>
+        <strong>Fortune Coins 2</strong>
+        <small>Confirmed top game in DR Congo &mdash; in-game screenshot pending.</small>
       </div>
       <div class="game-body">
-        <h3>Jeu vedette 3</h3>
-        <p>Aucun nom de jeu, fournisseur ou détail pour l’instant — rien n’est inventé ici.</p>
-        <div class="pending-note">ℹ️ Les meilleurs jeux de RD Congo sont toujours <b>en attente de confirmation</b> par le responsable des opérations (KOKO). Aucun nom de jeu, fournisseur, table de gains ou capture d’écran n’est publié avant confirmation et capture dans Bee77777.</div>
+        <h3>Fortune Coins 2</h3>
+        <p>L'un des jeux les plus joués en RDC, confirmé par KOKO. Capture d'écran réelle du jeu en attente dans Bee77777.</p>
       </div>
     </article>
-    <p style="font-size:12px;color:var(--hint);margin:2px 2px 0;line-height:1.5">Aucune image de jeu sur cette page : RD Congo n’a pas encore de captures d’écran vérifiées en jeu, et aucune image IA ne remplace une vraie capture. Les vraies captures ne seront ajoutées qu’une fois les meilleurs jeux confirmés et capturés dans la plateforme Bee77777.</p>
+
+    <p style="font-size:12px;color:var(--hint);margin:2px 2px 0;line-height:1.5">De vraies captures d'écran des jeux seront ajoutées une fois prises dans la plateforme Bee77777, en masquant les soldes et les noms d'utilisateur.</p>
   </section>
+
   <!-- HOW IT WORKS -->
   <section aria-labelledby="stepsTitle">
     <div class="sec-head">
       <h2 id="stepsTitle">Comment ça marche</h2>
-      <span>En moins d’une minute</span>
+      <span>En moins d'une minute</span>
     </div>
     <div class="steps">
       <div class="step">
         <div class="step-num">1</div>
         <div>
-          <h3>Suivre le Bot avec votre code</h3>
-          <p>Touchez « Suivre le Bot » — le Bot RD Congo n’est pas encore créé [待确认], le bouton affiche donc seulement un avis pour l’instant. Une fois le Bot en ligne, il s’ouvrira avec votre même code source (<span class="mono-inline" id="stepCode">drcongo_ads</span> [拟定，待核实]). Appuyez sur Démarrer et terminez l’inscription en 3 étapes : <b>RD Congo</b> (pays fixe) → votre <b>ID de jeu</b> (vous pouvez le passer) → <b>confirmation de l’âge</b>.</p>
+          <h3>Suivez le Bot avec votre code</h3>
+          <p>Touchez « Suivre le Bot » : @Bee77777DRCongoBot s'ouvre avec votre même code source (<span class="mono-inline" id="stepCode">—</span>). Appuyez sur Start et complétez l'inscription en 3 étapes : <b>RD Congo</b> (pays fixe) → votre <b>ID de jeu</b> (vous pouvez le passer) → <b>confirmation de l'âge</b>.</p>
         </div>
       </div>
       <div class="step">
         <div class="step-num">2</div>
         <div>
-          <h3>Rejoindre le canal officiel</h3>
-          <p>Le canal RD Congo est en ligne : <a href="https://t.me/Bee77777DRCongo">https://t.me/Bee77777DRCongo</a>. Les nouvelles officielles et les activités y seront publiées, et le Bot vérifiera votre abonnement au canal pendant l’inscription une fois qu’il sera créé et nommé administrateur du canal.</p>
+          <h3>Rejoignez la chaîne officielle</h3>
+          <p>Les actualités officielles et les activités de la RDC sont publiées sur @Bee77777DRCongo, et le Bot vérifie votre adhésion à la chaîne pendant l'inscription.</p>
         </div>
       </div>
       <div class="step">
         <div class="step-num">3</div>
         <div>
           <h3>Jouez et revenez quand vous voulez</h3>
-          <p>Entrez dans le jeu depuis ici ou depuis le Bot : il reste dans votre liste de discussions Telegram comme second accès permanent. Chaque jour à 20:00 (Kinshasa, proposé), le Bot envoie l’activité du jour. Le bouton Jouer ouvre bee77777.com directement — <b>[归因未接，裸站链]</b>.</p>
+          <p>Entrez dans le jeu depuis ici ou depuis le Bot : il reste dans votre liste Telegram comme deuxième accès permanent. Chaque jour à 19:30 (heure de Kinshasa), le Bot envoie l'activité du jour.</p>
         </div>
       </div>
     </div>
   </section>
+
   <footer>
     <div class="age">18+</div>
-    <p><strong>Réservé aux adultes de 18 ans et plus.</strong></p>
-    <p>Jouez de manière responsable. Bee77777 RD Congo · Brouillon statique — non déployé · Dépôt en attente de création par Ethan · Bot @Bee77777DRCongoBot (proposé — pas encore créé) · Canal https://t.me/Bee77777DRCongo · Activités quotidiennes à 20:00 (Kinshasa, proposé).</p>
+    <p><strong>For adults 18+ only.</strong></p>
+    <p>Jouez de manière responsable. Bee77777 RD Congo · Bot officiel @Bee77777DRCongoBot · Chaîne @Bee77777DRCongo · Activités quotidiennes à 19:30 (heure de Kinshasa).</p>
   </footer>
 </div>
 
@@ -372,7 +402,7 @@
   function sanitize(code){
     if (!code) return null;
     code = String(code).trim();
-    if (!/^[A-Za-z0-9_-]{1,64}$/.test(code)) return null;
+    if (!/^[A-Za-z0-9_-]{1,512}$/.test(code)) return null;
     return code;
   }
   function fromParams(params){
@@ -415,7 +445,7 @@
 
   var code = readStartParam();
   var codeLabel = code ? code : 'no code';
-  var botCode = code ? code : 'bot';
+  var botCode = (code && code.length <= 64) ? code : 'bot';
 
   /* ---------- Visitor + timestamp ---------- */
   var visitor = 'Visitor';
@@ -426,7 +456,7 @@
     if (u.username) visitor += ' · @' + u.username;
     if (name) {
       var g = document.getElementById('greeting');
-      g.textContent = 'Bonjour, ' + name.split(' ')[0] + ' ! Suivez le Bot pour recevoir les activités du jour et jouer en un tap.';
+      g.textContent = 'Hello, ' + name.split(' ')[0] + '! Follow the Bot to receive the daily activities and enter the game in one tap.';
     }
   }
   function pad(n){ return (n < 10 ? '0' : '') + n; }
@@ -460,28 +490,13 @@
     openExternal('https://bee77777.com');
   });
   document.getElementById('followBotBtn').addEventListener('click', function(){
-    // Bot not created yet: no Bot link on this page (iron rule). Show notice only.
-    showToast('Le Bot RD Congo n’est pas encore créé — [待确认]');
+    openTelegram('https://t.me/Bee77777DRCongoBot?start=' + encodeURIComponent(botCode));
   });
   document.getElementById('channelBtn').addEventListener('click', function(){
     openTelegram('https://t.me/Bee77777DRCongo');
   });
 
   /* ---------- Copy buttons ---------- */
-
-  /* ---------- New-user journey links (static page: taps go to the bot) ---------- */
-  var _tgLinks = document.querySelectorAll('[data-tg]');
-  for (var _i = 0; _i < _tgLinks.length; _i++) {
-    (function(el){
-      el.addEventListener('click', function(ev){ ev.preventDefault(); openTelegram(el.getAttribute('href')); });
-    })(_tgLinks[_i]);
-  }
-  var _extLinks = document.querySelectorAll('[data-ext]');
-  for (var _j = 0; _j < _extLinks.length; _j++) {
-    (function(el){
-      el.addEventListener('click', function(ev){ ev.preventDefault(); openExternal(el.getAttribute('href')); });
-    })(_extLinks[_j]);
-  }
 
   var toast = document.getElementById('toast');
   var toastTimer = null;
@@ -523,7 +538,6 @@
     })(copyBtns[i]);
   }
 })();
-
 </script>
 </body>
 </html>
